@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+pydantic
+deep-translator
+requests
+gTTS
+langdetect
